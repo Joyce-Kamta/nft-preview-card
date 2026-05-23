@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{   
+--Blue-main-BG: hsl(217, 54%, 11%);
+--Blue-card-BG: hsl(216, 50%, 16%);
+--Blue-line: hsl(215, 32%, 27%);
+--White: hsl(0, 0%, 100%);
+--Blue500: hsl(215, 51%, 70%);
+--Cyan: hsl(178, 100%, 50%);
+
+--Font-size-paragraph:1.125rem;
+--police: 'Outfit', sans-serif,
+}
+
+body{
+    background-color: var(--Blue-main-BG);
+    min-height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--police);
+    margin: 0;
+}
+.container{
+    background-color: var(--Blue-card-BG);
+    padding: 1.5rem;
+    max-width: 20.5rem;
+    border-radius: 1.5rem;
+    width: 90%;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+.card{
+    border-radius: 0.5rem;
+    overflow: hidden;
+    position: relative;
+    margin-block-end: 1.5rem ; 
+    cursor: pointer;
+    
+}
+.card-image{
+    display: block;
+    width: 100%;
+}
+h2{
+    color: var(--White);
+    font-family:'Outfit',sans-serif;
+    font-size:1.4rem;
+    margin-block-end: 1rem;  
+}
+h2:hover{
+    color: var(--Cyan);
+}
+
+
+.description{
+    color: var(--Blue500);
+    font-family: var(--police);
+    font-weight: 300;
+    font-size: var(--Font-size-paragraph);
+    margin-block-end: 1rem;
+    line-height: 1.6;
+}
+
+.time{
+    display: flex;
+    justify-content: space-between;
+    margin-block-end: 1rem;
+}
+.eth{
+    color: var(--Cyan);
+    font-weight: 600;
+}
+.days{
+    color: var(--Blue500);
+}
+hr{
+    border: none;
+    border-block-start:1px solid var(--Blue-line) ;
+    margin-block-end: 1rem;
+}
+.author{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.avatar{
+    width:2rem;
+    border-radius: 50%;
+    border: 1px solid var(--White);
+
+}
+.text{
+    color: var(--White);
+    cursor: pointer;
+}
+.text:hover{
+    color: var(--Cyan);
+}
+
+span{
+    color: var(--Blue500);
+}
